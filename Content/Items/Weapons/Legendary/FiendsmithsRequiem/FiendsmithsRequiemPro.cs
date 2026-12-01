@@ -124,7 +124,7 @@ namespace InfernalEclipseAPI.Content.Items.Weapons.Legendary.FiendsmithsRequiem
                 return;
             }
 
-            if (target != null && (player.HeldItem.CountsAsClass<SummonDamageClass>() || player.HeldItem.CountsAsClass<AverageDamageClass>()) && player.ItemAnimationActive)
+            if (target != null && (player.HeldItem.CountsAsClass<SummonDamageClass>() || player.HeldItem.CountsAsClass<AverageDamageClass>() || player.HeldItem.CountsAsClass<LegendarySummonMeleeSpeed>()) && player.ItemAnimationActive)
             {
                 AttackState = 1;
                 TargetIndex = target.whoAmI;
