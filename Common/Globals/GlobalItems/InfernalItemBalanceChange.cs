@@ -5790,11 +5790,13 @@ namespace InfernalEclipseAPI.Common.Globals.GlobalItems
                     item.useAnimation = 12;
                 }
 
+                /*
                 if (GetItem(sots, "Blongus", item))
                 {
                     item.useTime = 22;
                     item.useAnimation = 22;
                 }
+                */
 
                 if (GetItem(sots, "PhotonGeyser", item))
                 {
