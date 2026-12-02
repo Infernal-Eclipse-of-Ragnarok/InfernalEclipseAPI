@@ -6299,7 +6299,7 @@ namespace InfernalEclipseAPI.Common.Globals.GlobalItems
 
                     if (GetItem(console, "Omunikodo", item))
                     {
-                        item.damage = 70;
+                        item.damage = 50;
                     }
 
                     if (GetItem(console, "UtensilPoker", item))
